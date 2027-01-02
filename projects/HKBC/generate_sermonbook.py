@@ -426,7 +426,7 @@ sermon_tex_from_generation(confno_start, confno_end)
 
 
 confno_start = 81
-confno_end = 96
+confno_end = 98
 sermon_tex_from_generation(confno_start, confno_end)
 
 
